@@ -1,0 +1,10 @@
+{
+  "validation_r2": 0.865321225796988,
+  "validation_mae": 16911.197375441076,
+  "validation_rmse": 32140.786103037393,
+  "validation_rows": 292,
+  "training_rows": 1168,
+  "model": "Linear Regression",
+  "target_transform": "log1p(SalePrice)",
+  "split": "80% train / 20% validation; random_state=42"
+}
